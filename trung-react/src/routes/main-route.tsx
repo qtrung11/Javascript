@@ -34,6 +34,7 @@ import UseEffect from "../pages/foundation/use-effect";
 import { TrafficLight } from "../pages/sample-app/TrafficLight";
 import { MovieFilm } from "../pages/movie-flim";
 import UseRef from "../pages/foundation/use-ref";
+import PerformanceHook from "../pages/foundation/performance-hook";
 
 export const mainRoute = createBrowserRouter([
   // single route
@@ -175,6 +176,10 @@ export const mainRoute = createBrowserRouter([
        {
         path: "/use-ref",
         Component: UseRef
+      },
+      {
+        path: '/performance-hook',
+        Component: PerformanceHook
       }
     ],
   },

@@ -61,6 +61,7 @@ function AppLayout() {
     { name: "useEffect", path: "/use-effect", icon: overviewicon },
     { name: "useContext", path: "/use-context", icon: overviewicon },
     { name: "useRef", path: "/use-ref", icon: overviewicon },
+    { name: "Performance Hook", path: "/performance-hook", icon: overviewicon },
   ];
 
   return (
